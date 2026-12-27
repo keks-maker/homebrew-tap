@@ -1,0 +1,17 @@
+name: brew style and audit
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  style-audit:
+    runs-on: macos-latest
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@main
+      - uses: actions/checkout@v4
+      - name: Tap
+        run: |
+          brew tap keks-maker/tap "$GITHUB_WORKSPACE"
+          brew trust keks-maker/tap
+      - run: brew style Casks/streaming-hub.rb
+      - run: brew audit --cask --online keks-maker/tap/streaming-hub
