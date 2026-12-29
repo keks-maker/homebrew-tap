@@ -2,12 +2,12 @@ cask "streaming-hub" do
   version "0.19.0"
 
   on_arm do
-    sha256 "a23da47d8d89baf9c88fed553be53147b5e241eaf643e15423d1fe5135b9d668"
+    sha256 "d74fab552292e9d00341046c81f3ed636a408a9ad52e2fcf041d64aee63f0b68"
 
     url "https://github.com/keks-maker/streaming-hub/releases/download/v#{version}/Streaming.Hub-#{version}-mac.zip"
   end
   on_intel do
-    sha256 "e83880ae4aec75c64511021569b1e6809f372092152238b42123f6c89f3b4a61"
+    sha256 "a67f025396c1e6be97fed67aac66c58f57c5b1a8012b4a120057ac55789919c3"
 
     url "https://github.com/keks-maker/streaming-hub/releases/download/v#{version}-x64/Streaming.Hub-#{version}-mac-x64.zip"
   end
